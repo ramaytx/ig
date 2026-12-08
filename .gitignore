@@ -1,0 +1,16 @@
+.env
+railway.env
+session.json
+state.json
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.Python
+.idea/
+.vscode/
+*.log
+.ig_browser/
+dm_export.json
+dm_log.jsonl
